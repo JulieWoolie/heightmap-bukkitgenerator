@@ -1,0 +1,7 @@
+name: "HeightMapGen"
+version: "1.0.0"
+main: "com.juliewoolie.hmapgen.HeightmapGenPlugin"
+api-version: "1.21.8"
+load: "STARTUP"
+authors:
+  - "JulieWoolie"
